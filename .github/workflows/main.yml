@@ -22,8 +22,6 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
-      - name: Generate web scaffolding
-        run: flutter create --platforms=web --project-name duri_clinic_queue .
       - name: Build web
         run: flutter build web --release --base-href /${{ github.event.repository.name }}/
       - uses: actions/upload-pages-artifact@v3
