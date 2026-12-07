@@ -23,7 +23,9 @@ jobs:
         with:
           channel: stable
       - name: Generate web scaffolding
-        run: flutter create --platforms=web --project-name "$(sed -n 's/^name: //p' pubspec.yaml | head -1)" .
+        run: |
+          PROJECT_NAME="$(sed -n 's/^name: //p' pubspec.yaml | head -1)"
+          flutter create --platforms=web --project-name "$PROJECT_NAME" .
       - name: Build web
         run: flutter build web --release --base-href /${{ github.event.repository.name }}/
       - uses: actions/upload-pages-artifact@v3
