@@ -1,5 +1,7 @@
 # Duri — دوري
 
+![duri-clinic-queue screenshot](screenshot.png)
+
 A clinic queue app in Arabic (RTL), with a queue list, waiting counts and appointment tabs.
 
 - **Tech:** Flutter, Dart, Material 3, unit and widget tests
